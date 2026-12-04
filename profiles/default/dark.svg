@@ -143,9 +143,9 @@
       <rect class="" x="0" y="0" width="504" height="280" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> rahatBytes@github </tspan><tspan fill="#3d444d">─────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">........................................</tspan><tspan fill="#c9d1d9"> 6 days</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">........................................</tspan><tspan fill="#c9d1d9"> 8 days</tspan></text>
 <text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Location: </tspan><tspan fill="#484f58">...........................</tspan><tspan fill="#c9d1d9"> Dhaka, Bangladesh</tspan></text>
-<text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">.......</tspan><tspan fill="#c9d1d9"> JavaScript, TypeScript, CSS, PLpgSQL</tspan></text>
+<text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">.......</tspan><tspan fill="#c9d1d9"> TypeScript, JavaScript, PLpgSQL, CSS</tspan></text>
 <text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">───────────────────────────────────────────────</tspan></text>
 <text x="12" y="118" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Website: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#c9d1d9"> https://rahatbytes.vercel.app</tspan></text>
 <text x="12" y="136" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">.........................</tspan><tspan fill="#c9d1d9"> github.com/rahatBytes</tspan></text>
@@ -164,15 +164,15 @@
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
-    <rect x="24" y="52" width="172.23529411764707" height="8" fill="#f1e05a" rx="2" /><rect x="196.23529411764707" y="52" width="172.23529411764707" height="8" fill="#3178c6" rx="2" /><rect x="368.47058823529414" y="52" width="114.82352941176471" height="8" fill="#563d7c" rx="2" /><rect x="483.29411764705884" y="52" width="28.705882352941178" height="8" fill="#c5ff4a" rx="2" />
+    <rect x="24" y="52" width="172.23529411764707" height="8" fill="#3178c6" rx="2" /><rect x="196.23529411764707" y="52" width="172.23529411764707" height="8" fill="#f1e05a" rx="2" /><rect x="368.47058823529414" y="52" width="114.82352941176471" height="8" fill="#563d7c" rx="2" /><rect x="483.29411764705884" y="52" width="28.705882352941178" height="8" fill="#c5ff4a" rx="2" />
       <g transform="translate(24, 80)">
-        <circle cx="6" cy="-4" r="4" fill="#f1e05a" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">35%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#3178c6" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">35%</tspan></text>
       </g>
     
       <g transform="translate(268, 80)">
-        <circle cx="6" cy="-4" r="4" fill="#3178c6" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">35%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#f1e05a" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">35%</tspan></text>
       </g>
     
       <g transform="translate(24, 104)">
